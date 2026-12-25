@@ -24,7 +24,7 @@ Fine-tuning an Audio Spectrogram Transformer (AST) on the UrbanSound8K dataset f
 - Exploring transformer-based deep learning for audio classification.
 - Implementing model training and evaluation.
 
-**Technologies:** Python, PyTorch, Audio Processing, Deep Learning, Hugging Face.
+**Technologies:** Python, PyTorch, Audio Processing, Deep Learning.
 
 ---
 
