@@ -39,6 +39,4 @@ Fine-tuning an Audio Spectrogram Transformer (AST) on the UrbanSound8K dataset f
 
 ---
 
-<p align="center">
-  Learning, Exploring and Building New Things.
-</p>
+
