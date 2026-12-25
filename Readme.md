@@ -12,7 +12,7 @@
   - Machine Learning (ML)
   - Deep Learning (DL)
   - Large Language Models (LLMs)
-  - Quantum Computing
+  - Quantum Computing.
 
 ---
 
