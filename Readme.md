@@ -1,7 +1,6 @@
 
 <h2 align="center">Hey! I'm Suhail</h2>
 
----
 
 ### About Me
 
@@ -14,7 +13,6 @@
   - Large Language Models (LLMs)
   - Quantum Computing.
 
----
 
 ### Featured Project
 
